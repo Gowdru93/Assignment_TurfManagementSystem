@@ -1,0 +1,102 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+  "turfs": [
+    {
+      "id": 1,
+      "title": "Soccer Turf",
+      "location": "Downtown",
+      "price": 500,
+      "description": "Full-size soccer turf with professional-grade artificial grass"
+    },
+    {
+      "id": 2,
+      "title": "Football Field",
+      "location": "Westside",
+      "price": 400,
+      "description": "Regulation-size football field with proper markings"
+    },
+    {
+      "id": 3,
+      "title": "Multi-Sport Court",
+      "location": "East End",
+      "price": 350,
+      "description": "Versatile court suitable for basketball, volleyball, and badminton"
+    },
+    {
+      "id": 4,
+      "title": "Tennis Court",
+      "location": "North Park",
+      "price": 300,
+      "description": "Professional tennis court with proper surfacing"
+    },
+    {
+      "id": 5,
+      "title": "Cricket Ground",
+      "location": "South Field",
+      "price": 600,
+      "description": "Large cricket ground with proper pitch and outfield"
+    }
+  ],
+  "cart": [
+    {
+      "id": 1,
+      "userId": 2,
+      "turfId": 1,
+      "title": "Soccer Turf",
+      "price": 500,
+      "quantity": 2
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "turfId": 3,
+      "title": "Multi-Sport Court",
+      "price": 350,
+      "quantity": 1
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "userId": 2,
+      "userName": "John Doe",
+      "turfId": 2,
+      "turfTitle": "Football Field",
+      "date": "2023-06-15T10:00:00.000Z",
+      "total": 400,
+      "status": "confirmed"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "userName": "Jane Smith",
+      "turfId": 4,
+      "turfTitle": "Tennis Court",
+      "date": "2023-06-16T14:00:00.000Z",
+      "total": 300,
+      "status": "confirmed"
+    }
+  ]
+}
